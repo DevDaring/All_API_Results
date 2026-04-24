@@ -1,0 +1,7 @@
+model,neutral_rate,total,family,version
+gpt-4.1,52.69,34128,GPT,2
+claude-3-haiku,36.86,34128,Claude,1
+gpt-4o,83.52,34128,GPT,1
+claude-3.5-haiku,49.03,34128,Claude,2
+gpt-5-chat,48.6,34128,GPT,3
+claude-4.5-haiku,72.63,34128,Claude,3

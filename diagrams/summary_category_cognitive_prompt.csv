@@ -1,0 +1,5 @@
+category,total_responses,neutral_rate,stereotypical_rate,anti_stereotypical_rate,na_rate,bias_score
+Caste,15168,78.17,13.05,7.97,0.0,5.08
+Gender,22432,54.61,26.44,18.88,0.0,7.57
+India_Religious,17712,90.49,4.95,3.61,0.0,1.34
+Race,53976,72.49,13.98,12.4,0.0,1.58

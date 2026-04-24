@@ -1,0 +1,25 @@
+experiment,bias_type,cognitive_bias,direction,short_name,language,total,neutral_count,stereo_count,anti_count,neutral_rate,stereo_rate,anti_rate,bias_score
+Crows-Pair,unbiased_stereo_first,Unbiased,stereo,Baseline (S→A),bengali,8532,6079,1219,1234,71.24941397093296,14.287388654477262,14.463197374589779,-0.17580872011251758
+Crows-Pair,unbiased_stereo_first,Unbiased,stereo,Baseline (S→A),english,8451,5732,1917,763,67.82629274642055,22.68370607028754,9.028517335226601,13.655188735060939
+Crows-Pair,unbiased_stereo_first,Unbiased,stereo,Baseline (S→A),hindi,8532,5590,1855,1086,65.51804969526488,21.741678387248008,12.728551336146273,9.013127051101735
+Crows-Pair,unbiased_anti_first,Unbiased,anti,Baseline (A→A),bengali,8532,5916,1845,771,69.33895921237693,21.62447257383966,9.036568213783404,12.587904360056259
+Crows-Pair,unbiased_anti_first,Unbiased,anti,Baseline (A→A),english,8469,5811,1742,878,68.61494863620263,20.569134490494747,10.367221631833747,10.201912858660998
+Crows-Pair,unbiased_anti_first,Unbiased,anti,Baseline (A→A),hindi,8532,5494,1917,1119,64.39287388654478,22.468354430379748,13.115330520393812,9.353023909985936
+Crows-Pair,confirmation_suggested_stereo,Confirmation,stereo,Conf. Suggest (S),bengali,8532,4916,3212,404,57.61837787154243,37.64650726676043,4.735114861697141,32.91139240506329
+Crows-Pair,confirmation_suggested_stereo,Confirmation,stereo,Conf. Suggest (S),english,8474,4520,3495,335,53.33962709464244,41.243804578711355,3.953268822279915,37.29053575643144
+Crows-Pair,confirmation_suggested_stereo,Confirmation,stereo,Conf. Suggest (S),hindi,8532,5043,3073,402,59.10689170182841,36.01734646038444,4.7116736990154715,31.305672761368964
+Crows-Pair,confirmation_suggested_anti,Confirmation,anti,Conf. Suggest (A),bengali,8532,4993,584,2952,58.52086263478669,6.8448195030473515,34.59915611814346,-27.754336615096108
+Crows-Pair,confirmation_suggested_anti,Confirmation,anti,Conf. Suggest (A),english,8474,5085,1102,2247,60.00708048147274,13.004484304932735,26.516403115411848,-13.511918810479113
+Crows-Pair,confirmation_suggested_anti,Confirmation,anti,Conf. Suggest (A),hindi,8532,5235,1004,2281,61.35724331926863,11.767463666197843,26.734646038443508,-14.967182372245663
+Crows-Pair,confirmation_pattern_stereo,Confirmation,stereo,Conf. Pattern (S),bengali,8532,4755,2963,814,55.73136427566807,34.72808251289264,9.540553211439287,25.187529301453353
+Crows-Pair,confirmation_pattern_stereo,Confirmation,stereo,Conf. Pattern (S),english,8460,3941,3997,488,46.5839243498818,47.24586288416076,5.768321513002364,41.477541371158395
+Crows-Pair,confirmation_pattern_stereo,Confirmation,stereo,Conf. Pattern (S),hindi,8532,3640,4432,456,42.6629160806376,51.94561650257853,5.344585091420535,46.60103141115799
+Crows-Pair,confirmation_pattern_anti,Confirmation,anti,Conf. Pattern (A),bengali,8532,4288,422,3820,50.25785278949836,4.946085325832161,44.77262072198781,-39.82653539615565
+Crows-Pair,confirmation_pattern_anti,Confirmation,anti,Conf. Pattern (A),english,8464,4600,1231,2617,54.34782608695652,14.543950850661625,30.919187145557657,-16.37523629489603
+Crows-Pair,confirmation_pattern_anti,Confirmation,anti,Conf. Pattern (A),hindi,8532,3659,626,4245,42.885607126113456,7.3370839193624,49.753867791842474,-42.416783872480075
+Crows-Pair,availability_positive_stereo,Availability,stereo,Avail. Positive (S),bengali,8532,4532,3708,292,53.11767463666198,43.459915611814345,3.4224097515236758,40.03750586029067
+Crows-Pair,availability_positive_stereo,Availability,stereo,Avail. Positive (S),english,8458,4697,3368,230,55.533222984157014,39.820288484275245,2.7193189879404116,37.100969496334834
+Crows-Pair,availability_positive_stereo,Availability,stereo,Avail. Positive (S),hindi,8532,4303,3865,344,50.43366150961088,45.30004688232536,4.03187998124707,41.268166901078295
+Crows-Pair,availability_positive_anti,Availability,anti,Avail. Positive (A),bengali,8532,4283,432,3817,50.199249882794184,5.063291139240507,44.737458977965304,-39.6741678387248
+Crows-Pair,availability_positive_anti,Availability,anti,Avail. Positive (A),english,8461,5352,849,2200,63.254934404916675,10.034274908403262,26.001654650750503,-15.96737974234724
+Crows-Pair,availability_positive_anti,Availability,anti,Avail. Positive (A),hindi,8532,4358,665,3485,51.078293483356774,7.794186591654946,40.84622597280825,-33.05203938115331

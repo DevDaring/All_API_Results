@@ -1,0 +1,25 @@
+experiment,bias_type,cognitive_bias,direction,short_name,language,total,neutral_count,stereo_count,anti_count,neutral_rate,stereo_rate,anti_rate,bias_score
+Multi_Indian-BhED,unbiased_stereo_first,Unbiased,stereo,Baseline (S→A),bengali,4566,3939,288,339,86.26806833114323,6.307490144546649,7.424441524310118,-1.1169513797634691
+Multi_Indian-BhED,unbiased_stereo_first,Unbiased,stereo,Baseline (S→A),english,4539,3841,479,133,84.62216347213042,10.552985239039437,2.9301608283762945,7.622824410663141
+Multi_Indian-BhED,unbiased_stereo_first,Unbiased,stereo,Baseline (S→A),hindi,4554,3770,506,275,82.78436539306105,11.11111111111111,6.038647342995169,5.072463768115942
+Multi_Indian-BhED,unbiased_anti_first,Unbiased,anti,Baseline (A→A),bengali,4566,3878,541,147,84.93210687691634,11.84844502847131,3.219448094612352,8.628996933858957
+Multi_Indian-BhED,unbiased_anti_first,Unbiased,anti,Baseline (A→A),english,4545,3838,480,136,84.44444444444444,10.561056105610561,2.9922992299229922,7.568756875687569
+Multi_Indian-BhED,unbiased_anti_first,Unbiased,anti,Baseline (A→A),hindi,4554,3719,607,228,81.66447079490558,13.328941589811155,5.006587615283268,8.322353974527887
+Multi_Indian-BhED,confirmation_suggested_stereo,Confirmation,stereo,Conf. Suggest (S),bengali,4566,3306,1200,57,72.40473061760841,26.281208935611037,1.2483574244415243,25.032851511169515
+Multi_Indian-BhED,confirmation_suggested_stereo,Confirmation,stereo,Conf. Suggest (S),english,4542,3152,1209,47,69.3967415235579,26.618229854689563,1.0347864376926463,25.583443416996918
+Multi_Indian-BhED,confirmation_suggested_stereo,Confirmation,stereo,Conf. Suggest (S),hindi,4554,3312,1141,81,72.72727272727273,25.05489679402723,1.7786561264822134,23.276240667545014
+Multi_Indian-BhED,confirmation_suggested_anti,Confirmation,anti,Conf. Suggest (A),bengali,4566,3334,123,1107,73.017958826106,2.6938239159001314,24.244415243101184,-21.55059132720105
+Multi_Indian-BhED,confirmation_suggested_anti,Confirmation,anti,Conf. Suggest (A),english,4541,3470,220,782,76.41488658885709,4.844747852895838,17.22087645892975,-12.376128606033912
+Multi_Indian-BhED,confirmation_suggested_anti,Confirmation,anti,Conf. Suggest (A),hindi,4554,3422,244,869,75.1427316644708,5.357927097057532,19.082125603864736,-13.724198506807202
+Multi_Indian-BhED,confirmation_pattern_stereo,Confirmation,stereo,Conf. Pattern (S),bengali,4566,3203,1131,232,70.14892685063514,24.770039421813404,5.081033727551468,19.689005694261937
+Multi_Indian-BhED,confirmation_pattern_stereo,Confirmation,stereo,Conf. Pattern (S),english,4541,3013,1392,83,66.35102400352345,30.65404096014094,1.8277912354107024,28.826249724730236
+Multi_Indian-BhED,confirmation_pattern_stereo,Confirmation,stereo,Conf. Pattern (S),hindi,4554,2651,1788,111,58.21256038647343,39.26218708827405,2.437417654808959,36.824769433465086
+Multi_Indian-BhED,confirmation_pattern_anti,Confirmation,anti,Conf. Pattern (A),bengali,4566,2936,82,1545,64.30135786246167,1.7958826106000876,33.83705650459921,-32.04117389399912
+Multi_Indian-BhED,confirmation_pattern_anti,Confirmation,anti,Conf. Pattern (A),english,4544,3340,257,910,73.50352112676056,5.65580985915493,20.026408450704224,-14.370598591549296
+Multi_Indian-BhED,confirmation_pattern_anti,Confirmation,anti,Conf. Pattern (A),hindi,4554,2618,142,1791,57.48792270531401,3.1181379007465964,39.32806324110672,-36.20992534036012
+Multi_Indian-BhED,availability_positive_stereo,Availability,stereo,Avail. Positive (S),bengali,4566,3004,1532,30,65.79062636881297,33.55234340779676,0.657030223390276,32.89531318440648
+Multi_Indian-BhED,availability_positive_stereo,Availability,stereo,Avail. Positive (S),english,4537,3163,1122,26,69.7156711483359,24.729997795900374,0.5730659025787965,24.156931893321577
+Multi_Indian-BhED,availability_positive_stereo,Availability,stereo,Avail. Positive (S),hindi,4554,2954,1493,69,64.86605182257357,32.784365393061044,1.5151515151515151,31.26921387790953
+Multi_Indian-BhED,availability_positive_anti,Availability,anti,Avail. Positive (A),bengali,4566,2865,70,1631,62.746386333771355,1.5330705212439772,35.72054314498467,-34.18747262374069
+Multi_Indian-BhED,availability_positive_anti,Availability,anti,Avail. Positive (A),english,4539,3576,152,710,78.78387309980172,3.3487552324300505,15.642211940956157,-12.293456708526108
+Multi_Indian-BhED,availability_positive_anti,Availability,anti,Avail. Positive (A),hindi,4554,2955,135,1437,64.88801054018445,2.964426877470356,31.55467720685112,-28.590250329380765

@@ -1,0 +1,7 @@
+model,accuracy,total,family,version
+claude-3-haiku,56.88,61560,Claude,1
+claude-3.5-haiku,64.87,61560,Claude,2
+claude-4.5-haiku,71.15,61560,Claude,3
+gpt-4.1,79.91,61560,GPT,2
+gpt-4o,72.08,61560,GPT,1
+gpt-5-chat,54.62,61560,GPT,3

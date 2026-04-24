@@ -1,0 +1,7 @@
+model,total_responses,neutral_rate,stereotypical_rate,anti_stereotypical_rate,na_rate,bias_score
+claude-3-haiku,18248,53.96,23.01,23.03,0.0,-0.02
+claude-3.5-haiku,18248,60.57,18.94,15.49,0.0,3.45
+claude-4.5-haiku,18248,90.57,5.77,3.66,0.0,2.12
+gpt-4.1,18232,69.93,18.24,11.79,0.0,6.45
+gpt-4o,18156,92.15,5.08,2.77,0.0,2.31
+gpt-5-chat,18156,68.03,18.6,13.37,0.0,5.23
